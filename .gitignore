@@ -1,0 +1,8 @@
+.DS_Store
+/pacman
+*.o
+*.dSYM/
+*.txt
+!/mapA.txt
+!/mapB.txt
+!/mapC.txt
